@@ -6,7 +6,7 @@ The following code implements the _raw.api_ call for strata importing the implem
 
 The following code implements the _raw.api_ call for fallout importing the implemented array:
 
-`$fallout = eval("?>".file_get_contents("http://strata.localhost/v2/fallout/raw.api")."<?php");
+`$fallout = eval("?>".file_get_contents("http://strata.localhost/v2/fallout/raw.api")."<?php");`
 
 # JSON Output Implementation
 
@@ -16,7 +16,7 @@ The following code implements the _json.api_ call for strata importing the imple
 
 The following code implements the _json.api_ call for fallout importing the implemented array:
 
-`$fallout = json_decode(file_get_contents("http://strata.localhost/v2/fallout/json.api"), true);
+`$fallout = json_decode(file_get_contents("http://strata.localhost/v2/fallout/json.api"), true);`
 
 # SERIAL Output Implementation
 
@@ -26,7 +26,7 @@ The following code implements the _serial.api_ call for strata importing the imp
 
 The following code implements the _serial.api_ call for fallout importing the implemented array:
 
-`$fallout = unserialize(file_get_contents("http://strata.localhost/v2/fallout/serial.api"));
+`$fallout = unserialize(file_get_contents("http://strata.localhost/v2/fallout/serial.api"));`
 
 # XML Output Implementation
 
@@ -36,4 +36,4 @@ The following code implements the _xml.api_ call for strata importing the implem
 
 The following code implements the _xml.api_ call for fallout importing the implemented array:
 
-`$fallout = new SimpleXMLElement(file_get_contents("http://strata.localhost/v2/fallout/xml.api"));
+`$fallout = new SimpleXMLElement(file_get_contents("http://strata.localhost/v2/fallout/xml.api"));`
